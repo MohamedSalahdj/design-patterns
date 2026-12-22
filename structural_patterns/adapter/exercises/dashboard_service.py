@@ -1,8 +1,8 @@
-from .report_service_adapter import ReportServiceAdapter
+from .report_service_provider import ReportServiceProvider
 
 
 class DashboardService:
-    def __init__(self, provider: ReportServiceAdapter):
+    def __init__(self, provider: ReportServiceProvider):
         self._provider = provider
 
     def display(self) -> None:

@@ -4,12 +4,12 @@ import io
 
 from dataclasses import dataclass
 
-from .report_service_adapter import ReportServiceAdapter
+from .report_service_provider import ReportServiceProvider
 from .third_party_report_service import ReportService
 
 
 @dataclass
-class JSONReportServiceAdaptee(ReportServiceAdapter):
+class JSONReportServiceAdapter(ReportServiceProvider):
     report_service: ReportService
     
     def get_report(self) -> str:
